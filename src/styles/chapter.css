@@ -1,0 +1,197 @@
+.book-banner,
+.lesson-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 38px;
+  gap: 24px;
+  background: radial-gradient(
+    ellipse at 85% 45%,
+    color-mix(in srgb, var(--accent) 19%, #10253a),
+    #102033 65%
+  );
+  border-color: color-mix(in srgb, var(--accent) 35%, #243a50);
+}
+.book-banner h1,
+.lesson-hero h1 {
+  font-size: 48px;
+  margin: 12px 0;
+}
+.book-banner p,
+.lesson-hero p {
+  max-width: 700px;
+  margin: 0 0 20px;
+}
+.book-banner .mini-art,
+.lesson-hero .mini-art {
+  width: 200px;
+  height: 155px;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+.book-count {
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 650;
+}
+.back {
+  margin-bottom: 17px;
+}
+.lesson-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(290px, 0.75fr);
+  gap: 18px;
+  margin-top: 20px;
+  align-items: start;
+}
+.chapter-content {
+  padding: 28px;
+}
+.subheading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.subheading h3 {
+  color: #e9f4ff;
+  font-size: 17px;
+}
+.subheading .iconbutton {
+  margin-left: auto;
+}
+.chapter-content section {
+  padding: 20px 0;
+  border-top: 1px solid #2c4259;
+}
+.chapter-content h2 {
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+.chapter-content p {
+  font-size: 15px;
+}
+.principle {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0;
+  align-items: flex-start;
+}
+.principle svg {
+  color: #77e1b2;
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+.chapter-content .example,
+.chapter-content .mistake {
+  border: 1px solid #38566e;
+  padding: 19px;
+  border-radius: 13px;
+  margin-top: 15px;
+  background: #172e43;
+}
+.chapter-content .mistake {
+  background: #352b25;
+  border-color: #5f4935;
+}
+.example h2 {
+  margin-top: 8px;
+}
+.lesson-side {
+  display: grid;
+  gap: 15px;
+}
+.launch-card,
+.quiz,
+.insight,
+.solver {
+  padding: 20px;
+}
+.launch-card {
+  display: grid;
+  gap: 13px;
+}
+.launch-card .mini-art {
+  border-radius: 11px;
+}
+.launch-card p {
+  font-size: 13px;
+}
+.answer-options {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+.answer {
+  background: #152a40;
+  border: 1px solid #334c65;
+  border-radius: 9px;
+  padding: 11px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  font-size: 13px;
+}
+.answer:hover {
+  background: #25425a;
+}
+.answer span {
+  display: grid;
+  place-items: center;
+  min-width: 23px;
+  height: 23px;
+  background: #283d55;
+  color: #c6d6e5;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+}
+.answer svg {
+  margin-left: auto;
+}
+.answer.correct {
+  border-color: #62d6a5;
+  background: #17453a;
+}
+.answer.wrong {
+  border-color: #dbb274;
+  background: #443425;
+}
+.quiz > p {
+  font-size: 14px;
+}
+.feedback {
+  margin-top: 14px;
+  border-radius: 11px;
+  border: 1px solid;
+  padding: 13px 14px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.feedback b {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 4px;
+}
+.feedback p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #c4d2dc;
+}
+.feedback.good {
+  background: #123c35;
+  border-color: #2d6555;
+  color: #78e6b8;
+}
+.feedback.warn {
+  background: #382b25;
+  border-color: #73563c;
+  color: #ffd694;
+}
+.feedback small {
+  display: block;
+  margin-top: 7px;
+}

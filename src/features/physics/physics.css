@@ -1,0 +1,68 @@
+.circuit-label {
+  color: #e1f4ff;
+  background: #152d40eb;
+  border: 1px solid #567894;
+  padding: 4px 7px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 650;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px #0006;
+}
+.live-explanation {
+  display: grid;
+  gap: 9px;
+  border-top: 1px solid #39506a;
+  padding-top: 12px;
+}
+.live-explanation h3 {
+  font-size: 15px;
+  color: #b9e7ec;
+}
+.live-explanation .calculation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.calculation-grid > div {
+  border: 1px solid #425875;
+  border-radius: 8px;
+  background: #172c40;
+  padding: 9px;
+}
+.calculation-grid small,
+.calculation-grid strong {
+  display: block;
+}
+.calculation-grid small {
+  font-size: 10px;
+}
+.calculation-grid strong {
+  font-size: 16px;
+  color: #b6e9ef;
+  margin-top: 4px;
+}
+.live-explanation dt {
+  font-size: 11px;
+  color: #9ddbe6;
+  font-weight: 700;
+}
+.live-explanation dd {
+  margin: 0 0 7px;
+  color: #c6d7e4;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.live-explanation dl {
+  margin: 0;
+  display: grid;
+  gap: 4px;
+}
+.formula-live {
+  font: 600 14px/1.45 system-ui;
+  color: #eaf6fc;
+  background: #152b40;
+  border: 1px solid #3a5570;
+  padding: 10px;
+  border-radius: 10px;
+}

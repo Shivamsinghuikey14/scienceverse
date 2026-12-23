@@ -1,0 +1,221 @@
+@media (max-width: 1180px) {
+  .sidebar {
+    width: 220px;
+  }
+  .sidebar + main {
+    margin-left: 220px;
+  }
+  .content {
+    padding: 25px;
+  }
+  .topbar {
+    padding: 0 24px;
+  }
+  .subject-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .chapter-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .search {
+    width: 190px;
+  }
+  .hero-text {
+    padding: 27px;
+  }
+  .hero-text h2 {
+    font-size: 48px;
+  }
+  .solve-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 850px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.2s;
+  }
+  .sidebar.mobile-open {
+    transform: translateX(0);
+    box-shadow: 20px 0 50px #000a;
+  }
+  .sidebar + main {
+    margin-left: 0;
+  }
+  .mobile-toggle {
+    display: grid;
+  }
+  .topbar {
+    height: 64px;
+    padding: 0 15px;
+    gap: 9px;
+  }
+  .breadcrumb {
+    margin-right: auto;
+    font-size: 11px;
+  }
+  .top-actions {
+    gap: 6px;
+  }
+  .top-actions select {
+    max-width: 105px;
+  }
+  .search {
+    width: 170px;
+  }
+  .content {
+    padding: 22px 18px 50px;
+  }
+  .lab-grid,
+  .lesson-columns,
+  .lab-bottom {
+    grid-template-columns: 1fr;
+  }
+  .play-page {
+    padding: 0 18px 30px;
+  }
+  .scene-wrap {
+    height: 450px;
+  }
+  .play-title {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .play-title h1 {
+    font-size: 34px;
+  }
+  .hero-scene {
+    min-height: 270px;
+  }
+  .home-hero {
+    min-height: 300px;
+  }
+  .hero-text h2 {
+    font-size: 42px;
+  }
+  .focus-mode .controls {
+    display: block;
+  }
+}
+@media (max-width: 550px) {
+  .topbar .breadcrumb {
+    display: none;
+  }
+  .search {
+    width: min(45vw, 200px);
+  }
+  .top-actions select {
+    font-size: 11px;
+    max-width: 90px;
+  }
+  .avatar {
+    display: none;
+  }
+  .welcome-row {
+    display: block;
+  }
+  .welcome-row .secondary {
+    margin-top: 13px;
+  }
+  .home-hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-scene {
+    height: 280px;
+    min-height: 280px;
+  }
+  .hero-text h2 {
+    font-size: 46px;
+  }
+  .subject-grid,
+  .chapter-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+  .subject-card h3 {
+    font-size: 17px;
+  }
+  .subject-card > div:last-child {
+    padding: 12px;
+  }
+  .mini-art {
+    height: 105px;
+  }
+  .chapter-card {
+    padding: 13px;
+    min-height: 210px;
+  }
+  .chapter-card h3 {
+    font-size: 16px;
+  }
+  .chapter-card p {
+    font-size: 11px;
+  }
+  .chapter-card-top .tag {
+    font-size: 9px;
+  }
+  .section-header {
+    align-items: flex-start;
+  }
+  .section-header h2 {
+    font-size: 20px;
+  }
+  .section-header .plain {
+    font-size: 11px;
+    white-space: normal;
+  }
+  .book-banner,
+  .lesson-hero {
+    padding: 22px;
+    align-items: flex-start;
+  }
+  .book-banner h1,
+  .lesson-hero h1 {
+    font-size: 32px;
+  }
+  .book-banner .mini-art,
+  .lesson-hero .mini-art {
+    display: none;
+  }
+  .chapter-content {
+    padding: 20px;
+  }
+  .play-toolbar {
+    gap: 8px;
+  }
+  .play-toolbar .plain,
+  .play-toolbar .secondary {
+    font-size: 10px;
+    padding: 7px;
+  }
+  .play-identity {
+    font-size: 11px;
+  }
+  .play-identity small {
+    display: none;
+  }
+  .scene-wrap {
+    height: 360px;
+  }
+  .viewport-caption {
+    font-size: 10px;
+    flex-wrap: wrap;
+  }
+  .solve-grid {
+    grid-template-columns: 1fr;
+  }
+  .play-title p {
+    font-size: 13px;
+  }
+  .play-title h1 {
+    font-size: 29px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

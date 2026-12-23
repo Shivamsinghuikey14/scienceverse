@@ -1,0 +1,118 @@
+.assistant {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  top: 90px;
+  width: min(410px, calc(100vw - 36px));
+  z-index: 40;
+  background: #101e32;
+  border: 1px solid #4e6591;
+  border-radius: 18px;
+  box-shadow: 0 22px 80px #000a;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.assistant-head {
+  padding: 17px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1b2c49;
+  border-bottom: 1px solid #3d4c6b;
+}
+.assistant-head div:nth-child(2) {
+  flex: 1;
+}
+.assistant-head b,
+.assistant-head small {
+  display: block;
+}
+.assistant-head small {
+  font-size: 11px;
+  margin-top: 3px;
+}
+.ai-orb {
+  width: 37px;
+  height: 37px;
+  background: #3b376a;
+  display: grid;
+  place-items: center;
+  color: #c9baff;
+  border-radius: 10px;
+}
+.assistant-body {
+  flex: 1;
+  overflow: auto;
+  padding: 17px;
+}
+.assistant-body > p {
+  font-size: 13px;
+}
+.context {
+  padding: 12px;
+  background: #183d4d;
+  color: #b1f0f3;
+  border-radius: 9px;
+  margin: 12px 0;
+  font-size: 12px;
+}
+.exchange {
+  display: grid;
+  gap: 9px;
+  margin: 17px 0;
+}
+.question-bubble {
+  padding: 11px;
+  background: #29445e;
+  border-radius: 10px 10px 2px 10px;
+  font-size: 13px;
+  margin-left: 35px;
+}
+.answer-bubble {
+  padding: 13px;
+  background: #192b41;
+  border: 1px solid #31495f;
+  font-size: 13px;
+  white-space: pre-wrap;
+  line-height: 1.6;
+  border-radius: 10px 10px 10px 2px;
+}
+.suggestions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+.suggestions button {
+  background: #263852;
+  border: 1px solid #415979;
+  font-size: 11px;
+  padding: 8px;
+  border-radius: 8px;
+}
+.assistant-form {
+  display: flex;
+  gap: 9px;
+  border-top: 1px solid #354c68;
+  padding: 13px;
+}
+.assistant-form input {
+  background: #0b1828;
+  border: 1px solid #38516a;
+  border-radius: 9px;
+  padding: 11px;
+  width: 100%;
+  color: #fff;
+  font-size: 13px;
+}
+.assistant-form button {
+  background: #74e0e8;
+  color: #081b2a;
+  border-radius: 9px;
+  padding: 10px;
+}
+.no-webgl {
+  padding: 30px;
+  color: #f1d5a8;
+}

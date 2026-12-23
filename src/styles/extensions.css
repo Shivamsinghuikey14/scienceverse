@@ -1,0 +1,83 @@
+.flight,
+.element-table,
+.challenge-banner {
+  margin-top: 17px;
+  padding: 20px;
+}
+.flight > p,
+.element-table > p {
+  font-size: 13px;
+  margin: 10px 0;
+}
+.flight-grid {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 17px;
+  margin-top: 14px;
+}
+.flight-scene {
+  height: 360px;
+  border: 1px solid #31516a;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.flight-grid input {
+  width: 100%;
+  accent-color: var(--accent);
+}
+.challenge-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--accent);
+}
+.challenge-banner p {
+  font-size: 13px;
+  margin-top: 5px;
+}
+.element-grid {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 8px;
+}
+.element-grid button {
+  background: #183247;
+  border: 1px solid #34556e;
+  border-radius: 8px;
+  display: grid;
+  text-align: left;
+  padding: 10px;
+  gap: 3px;
+  min-width: 0;
+}
+.element-grid button.selected {
+  border-color: #75eaf0;
+  background: #265065;
+}
+.element-grid b {
+  font-size: 23px;
+  color: var(--accent);
+}
+.element-grid small,
+.element-grid span {
+  font-size: 10px;
+  overflow-wrap: anywhere;
+  color: #c3d6e4;
+}
+@media (max-width: 850px) {
+  .flight-grid {
+    grid-template-columns: 1fr;
+  }
+  .element-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+.factor-reason {
+  padding: 13px;
+  border-radius: 9px;
+  background: #1e3049;
+  margin-top: 15px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #bcd0e1;
+}

@@ -1,0 +1,229 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 245px;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 17px;
+  background: #0b1727;
+  border-right: 1px solid #25384e;
+  z-index: 20;
+}
+.brand {
+  padding: 0 5px;
+  margin: 0 0 38px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-align: left;
+  background: none;
+}
+.mark {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  background: linear-gradient(135deg, #225367, #584d91);
+  border: 1px solid #527586;
+  border-radius: 13px;
+  box-shadow: 0 0 25px #54d2dc20;
+}
+.brand b {
+  display: block;
+  font-size: 19px;
+  letter-spacing: -0.6px;
+}
+.brand b span {
+  color: #71e4e9;
+}
+.brand small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 1.4px;
+  margin-top: 3px;
+  color: #8198b1;
+}
+.nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 25px;
+}
+.nav-group > span {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #7790aa;
+  font-weight: 750;
+  margin: 0 10px 8px;
+}
+.nav-group button {
+  background: transparent;
+  border-radius: 10px;
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  padding: 12px 10px;
+  text-align: left;
+  color: #abbfd1;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.nav-group button i {
+  display: grid;
+  place-items: center;
+}
+.nav-group button small {
+  margin-left: auto;
+  color: #7d98b3;
+  font-size: 11px;
+}
+.nav-group button:hover {
+  background: #172c41;
+}
+.nav-group button.selected {
+  background: linear-gradient(110deg, #1a3b4b, #21344f);
+  color: #f3fbff;
+  box-shadow: inset 3px 0 #6fe4e8;
+}
+.sidebar-footer {
+  margin-top: auto;
+  display: grid;
+  gap: 12px;
+}
+.progress-mini {
+  padding: 14px;
+  border: 1px solid #29435a;
+  background: #111f31;
+  border-radius: 12px;
+}
+.progress-mini b {
+  font-size: 12px;
+}
+.progress-mini small {
+  font-size: 11px;
+}
+.progress-track {
+  height: 7px;
+  overflow: hidden;
+  background: #2b3d51;
+  border-radius: 10px;
+  margin: 12px 0 7px;
+}
+.progress-track i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #64e7ce, #91b9ff);
+  border-radius: 10px;
+}
+.assistant-launch {
+  padding: 13px 10px;
+  background: #1d2748;
+  border: 1px solid #434e7e;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  color: #c8bcff;
+}
+.assistant-launch div {
+  flex: 1;
+}
+.assistant-launch b,
+.assistant-launch small {
+  display: block;
+  font-size: 12px;
+}
+.assistant-launch small {
+  font-size: 10px;
+  margin-top: 3px;
+}
+.sidebar + main {
+  margin-left: 245px;
+  min-height: 100vh;
+}
+.topbar {
+  height: 73px;
+  position: sticky;
+  top: 0;
+  z-index: 12;
+  border-bottom: 1px solid #26394d;
+  background: #0a1726e8;
+  backdrop-filter: blur(14px);
+  padding: 0 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.breadcrumb {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  color: #8ca5bc;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.breadcrumb b {
+  color: #e5f0ff;
+  font-weight: 650;
+}
+.top-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.search {
+  height: 40px;
+  width: 260px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #2d455c;
+  border-radius: 11px;
+  color: #91abc3;
+  background: #101f31;
+}
+.search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: #f2f8ff;
+  font-size: 13px;
+}
+.search button {
+  background: none;
+  color: #a5bbce;
+  padding: 0;
+}
+.top-actions select,
+.control select {
+  padding: 10px 12px;
+  border: 1px solid #36516c;
+  background: #14263b;
+  border-radius: 10px;
+  color: #e6f1ff;
+  font-size: 13px;
+}
+.avatar {
+  border-radius: 12px;
+  background: #264257;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  color: #b7e8f1;
+}
+.mobile-toggle {
+  display: none;
+}
+.content {
+  max-width: 1600px;
+  margin: auto;
+  padding: 33px 36px 70px;
+}

@@ -1,0 +1,114 @@
+.notebook {
+  margin: 20px 0;
+  padding: 22px;
+  display: grid;
+  gap: 15px;
+}
+.notebook-heading,
+.notebook-heading > div,
+.notebook-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.notebook-heading svg {
+  color: #8ce9ef;
+}
+.notebook-heading h2 {
+  font-size: 20px;
+}
+.notebook-heading p,
+.notebook small {
+  font-size: 12px;
+}
+.notebook-writing {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.notebook-writing label {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.notebook-writing textarea {
+  width: 100%;
+  resize: vertical;
+  background: #0b1929;
+  border: 1px solid #38516c;
+  color: #eaf7ff;
+  border-radius: 10px;
+  padding: 11px;
+  font: inherit;
+  font-weight: 400;
+}
+.notebook-actions {
+  justify-content: flex-start;
+  gap: 9px;
+}
+.sweep-controls {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.sweep-controls select {
+  padding: 9px;
+  background: #14263b;
+  color: inherit;
+  border: 1px solid #38516c;
+  border-radius: 9px;
+}
+.notebook-empty {
+  border: 1px dashed #3f5771;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 18px;
+  border-radius: 10px;
+}
+.notebook-empty p {
+  font-size: 13px;
+}
+.notebook-table {
+  overflow: auto;
+  border: 1px solid #30465d;
+  border-radius: 9px;
+}
+.notebook-table table {
+  border-collapse: collapse;
+  min-width: 100%;
+  font-size: 12px;
+  text-align: left;
+}
+.notebook-table td,
+.notebook-table th {
+  padding: 10px;
+  border-bottom: 1px solid #2b4056;
+}
+.notebook-table th {
+  background: #193147;
+  color: #b5dfef;
+  white-space: nowrap;
+}
+.notebook-table td button {
+  background: transparent;
+  color: #a7c3d9;
+}
+.notebook-table tr:last-child td {
+  border-bottom: 0;
+}
+@media (max-width: 640px) {
+  .notebook-writing {
+    grid-template-columns: 1fr;
+  }
+  .notebook {
+    padding: 15px;
+  }
+  .notebook-heading .secondary {
+    font-size: 12px;
+  }
+}

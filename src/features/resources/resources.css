@@ -1,0 +1,74 @@
+.resources {
+  margin: 18px 0;
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+}
+.resources-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.resources-head h2 {
+  font-size: 19px;
+}
+.resources-head p {
+  font-size: 12px;
+}
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.resource-card {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  color: #eaf5ff;
+  text-decoration: none;
+  border: 1px solid #39556e;
+  background: #142b3e;
+  padding: 14px;
+  border-radius: 12px;
+}
+.resource-card:hover {
+  border-color: #83e0e8;
+}
+.resource-icon {
+  height: 39px;
+  width: 39px;
+  display: grid;
+  place-items: center;
+  color: #8ce9ef;
+  background: #25485c;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+.resource-card > div {
+  flex: 1;
+}
+.resource-card small,
+.resource-card strong {
+  display: block;
+}
+.resource-card small {
+  font-size: 10px;
+}
+.resource-card strong {
+  font-size: 14px;
+  margin: 4px 0;
+}
+.resource-card p {
+  font-size: 12px;
+}
+.resource-card > svg {
+  flex-shrink: 0;
+  color: #8ce9ef;
+}
+@media (max-width: 700px) {
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+}

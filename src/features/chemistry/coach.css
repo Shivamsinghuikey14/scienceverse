@@ -1,0 +1,138 @@
+.coach-panel,
+.particle-inspector {
+  border: 1px solid #36536a;
+  border-radius: 13px;
+  background: #101f33;
+  padding: 13px;
+  display: grid;
+  gap: 10px;
+}
+.coach-panel header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.coach-panel h3,
+.particle-inspector h3 {
+  font-size: 15px;
+}
+.coach-panel header span {
+  font-size: 11px;
+  color: #9bded9;
+  font-weight: 750;
+}
+.coach-check {
+  border: 1px solid #615141;
+  border-radius: 10px;
+  background: #2b2830;
+  overflow: hidden;
+}
+.coach-check.passed {
+  border-color: #386658;
+  background: #153c36;
+}
+.coach-summary {
+  display: flex;
+  gap: 9px;
+  background: transparent;
+  color: #f8cd99;
+  padding: 11px;
+  width: 100%;
+  text-align: left;
+  align-items: center;
+}
+.coach-check.passed .coach-summary {
+  color: #a3eed3;
+}
+.coach-summary > div {
+  flex: 1;
+  min-width: 0;
+}
+.coach-summary strong,
+.coach-summary span {
+  display: block;
+}
+.coach-summary strong {
+  font-size: 12px;
+}
+.coach-summary span {
+  font-size: 11px;
+  color: #c9dbe5;
+  margin-top: 3px;
+}
+.coach-body {
+  padding: 0 12px 12px;
+  color: #d0e0ed;
+}
+.coach-body p,
+.particle-inspector p {
+  font-size: 12px;
+}
+.coach-body dl,
+.particle-inspector dl {
+  margin: 7px 0 0;
+  font-size: 12px;
+  display: grid;
+  gap: 3px;
+}
+.coach-body dt,
+.particle-inspector dt {
+  color: #9fdfed;
+  font-weight: 750;
+  font-size: 11px;
+}
+.coach-body dd,
+.particle-inspector dd {
+  margin: 0 0 5px;
+  line-height: 1.5;
+}
+.coach-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.coach-controls button {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  background: #182d44;
+  color: #d3e3ef;
+  border: 1px solid #3a546e;
+  border-radius: 7px;
+  padding: 7px 9px;
+  font-size: 11px;
+}
+.coach-controls button i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.coach-controls button.active {
+  background: #295365;
+  border-color: #7ce7e8;
+  color: #fff;
+}
+.particle-inspector {
+  padding: 15px;
+}
+.sv-lab > .coach-panel {
+  margin: 17px 0;
+  padding: 17px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+}
+.sv-lab > .coach-panel header {
+  grid-column: 1/-1;
+}
+.sv-lab > .coach-panel .coach-summary {
+  align-items: flex-start;
+}
+.sv-lab > .coach-panel .coach-summary > svg {
+  flex-shrink: 0;
+}
+@media (max-width: 700px) {
+  .sv-lab > .coach-panel {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,59 @@
+.factor-workshop {
+  padding: 22px;
+  margin-top: 17px;
+}
+.factor-workshop h2 {
+  font-size: 21px;
+}
+.factor-workshop > p {
+  font-size: 13px;
+  margin-bottom: 13px;
+}
+.factor-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+}
+.factor-3d {
+  height: 330px;
+  border: 1px solid #3d5772;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.factor-inputs {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+}
+.factor-inputs label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.factor-inputs input {
+  width: 92px;
+  padding: 9px;
+  border-radius: 8px;
+  border: 1px solid #47647e;
+  background: #102337;
+  color: #e7f5ff;
+}
+.factor-expansion {
+  background: #20334c;
+  padding: 12px;
+  border-radius: 10px;
+  color: #f1cf95;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.factor-inputs .feedback {
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .factor-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,57 @@
+.apparatus-label {
+  display: block;
+  white-space: nowrap;
+  padding: 6px 8px;
+  background: #102840e8;
+  border: 1px solid #749ab3;
+  color: #d8effe;
+  border-radius: 7px;
+  font-size: 11px;
+  font-family: system-ui;
+  box-shadow: 0 8px 20px #0006;
+}
+.separation-methods {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+.separation-methods button {
+  padding: 10px 8px;
+  color: #d0e7f2;
+  background: #1a3148;
+  border: 1px solid #3a566d;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 650;
+}
+.separation-methods button.active {
+  background: #285568;
+  border-color: #84e1e5;
+  color: #fff;
+}
+.separation-reason {
+  display: grid;
+  gap: 4px;
+}
+.separation-reason h3 {
+  font-size: 13px;
+  color: #a3dee6;
+  margin-top: 6px;
+}
+.separation-reason p {
+  font-size: 12px;
+}
+.separation-actions {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.chromatography-data {
+  padding: 20px;
+  margin: 17px 0;
+  display: grid;
+  gap: 12px;
+}
+.chromatography-data p {
+  font-size: 13px;
+}

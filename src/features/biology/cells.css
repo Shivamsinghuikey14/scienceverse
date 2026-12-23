@@ -1,0 +1,83 @@
+.cell-tools .sv-mode-tabs {
+  margin: 0;
+}
+.cell-tools .sv-mode-tabs button {
+  flex: 1;
+}
+.cell-parts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.cell-parts button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: #dfedf5;
+  background: #162d42;
+  border: 1px solid #3b5670;
+  border-radius: 8px;
+  padding: 9px;
+  text-align: left;
+  font-size: 12px;
+  line-height: 1.25;
+}
+.cell-parts button i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.cell-parts button small {
+  font-size: 9px;
+  display: block;
+  width: 100%;
+  padding-left: 15px;
+  color: #aabbd0;
+}
+.cell-parts button.active {
+  border-color: #8fead7;
+  background: #28534d;
+}
+.cell-reason {
+  display: grid;
+  gap: 4px;
+}
+.cell-reason h3 {
+  font-size: 13px;
+  color: #abdfe6;
+  margin-top: 6px;
+}
+.cell-reason p {
+  font-size: 12px;
+}
+.cell-quiz {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  background: #172c43;
+  border: 1px solid #3d6079;
+  border-radius: 11px;
+}
+.cell-quiz h3 {
+  font-size: 13px;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.cell-quiz p {
+  font-size: 13px;
+}
+.cell-label {
+  display: block;
+  color: #ecfffc;
+  background: #142d43e6;
+  border: 1px solid #7fd8d8;
+  border-radius: 7px;
+  padding: 6px 9px;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 7px 18px #00132270;
+}
